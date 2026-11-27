@@ -23,4 +23,3 @@ void showStock(const int stock[]) {
         cout << "Product " << char('A' + i) << ": " << stock[i] << "\n";
     }
 }
-//hkljklvnjlhj
