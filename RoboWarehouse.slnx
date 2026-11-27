@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RoboWarehouse/RoboWarehouse.vcxproj" Id="6cd9b2ae-99fa-45f1-8e91-7c58ce6f719e" />
+</Solution>
