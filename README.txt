@@ -1,12 +1,11 @@
 RoboWarehouse - Robot Task Manager (CET211, Fall 2026)
 =====================================================
-Team: TeamXX
 Members (name - ID):
- 1. ______________ (Team Leader)
- 2. ______________
- 3. ______________
- 4. ______________
- 5. ______________
+ 1. **Omar Ahmed Ramadan (Team Leader)**
+ 2. Ahmed Mohamed Fathy
+ 3. Ahmed Shafiq Ragab Shafiq 
+ 4. Abanoub Reda Abdelsayed 
+ 5. Mohamed Nabile Arafa 
 
 How to compile
 --------------
