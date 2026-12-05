@@ -21,6 +21,8 @@ bool executeNext(TaskQueue &q, int stock[], ResultLog &log) {
             if (stock[idx] >= currentTask.quantity) {
                 stock[idx] -= currentTask.quantity;
                 success = true;
+            } else {
+                cout << "Insufficient stock for product " << currentTask.product << ".\n";
             }
         } else if (currentTask.type == "RESTOCK") {
             stock[idx] += currentTask.quantity;
