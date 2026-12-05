@@ -1,7 +1,5 @@
 // log_search.cpp - last-5 result log + linear search in the queue
-// Owner: Member 3  | Branch: feat/log-search
-// TODO: replace each stub with the real implementation.
-
+// Owner: Member 3  
 #include <iostream>
 #include <string>
 #include "warehouse.h"
