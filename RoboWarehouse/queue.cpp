@@ -23,8 +23,7 @@ bool isQueueFull(const TaskQueue& q) {
 // Returns false (queue unchanged) if full; the caller prints the message.
 bool addTask(TaskQueue& q, const Task& t) {
     if (isQueueFull(q)) {
-        
-           return false;
+        return false;
     }
     q.items[q.rear] = t;
     q.rear = (q.rear + 1) % QUEUE_CAPACITY;   // wrap around
@@ -59,3 +58,4 @@ void showPending(const TaskQueue& q) {
             << " | Product " << t.product
             << " | Qty: " << t.quantity << "\n";
     }
+}
