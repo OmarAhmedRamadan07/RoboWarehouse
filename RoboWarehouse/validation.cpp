@@ -11,6 +11,7 @@ int readValidInt(const string &prompt) {
     while (true) {
         cout << prompt;
         if (cin >> value) {
+            cin.ignore(numeric_limits<streamsize>::max(), '\n'); 
             return value;
         }
 
