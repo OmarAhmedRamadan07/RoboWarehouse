@@ -1,11 +1,33 @@
 // validation.cpp - input protection
-// Owner: Member 4  | Branch: feat/exec-validation
-// TODO: replace each stub with the real implementation.
+// Owner: Member 4 | Branch: feat/exec-validation
 #include <iostream>
+#include <limits>
 #include "warehouse.h"
 using namespace std;
 
-int  readValidInt(const string &prompt)          { /* TODO */ return 0; }
-bool isValidType(const string &type)             { /* TODO */ return false; }
-bool isValidProduct(char product)                { /* TODO */ return false; }
-bool isDuplicateId(const TaskQueue &q, int id)   { /* TODO */ return false; }
+int readValidInt(const string &prompt) {
+    int value = 0;
+
+    while (true) {
+        cout << prompt;
+        if (cin >> value) {
+            return value;
+        }
+
+        cin.clear();
+        cin.ignore(numeric_limits<streamsize>::max(), '\n');
+        cout << "Invalid input. Please enter a valid integer.\n";
+    }
+}
+
+bool isValidType(const string &type) {
+    return type == "PICK" || type == "RESTOCK";
+}
+
+bool isValidProduct(char product) {
+    return product == 'A' || product == 'B' || product == 'C';
+}
+
+bool isDuplicateId(const TaskQueue &q, int taskId) {
+    return findTask(q, taskId) != -1;
+}

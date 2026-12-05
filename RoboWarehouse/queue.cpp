@@ -1,6 +1,5 @@
 // queue.cpp - Circular FIFO task queue (capacity 20)
 // Owner: Member 2  | Branch: feat/queue
-// TODO: replace each stub with the real implementation.
 #include <iostream>
 #include "warehouse.h"
 using namespace std;
@@ -24,7 +23,8 @@ bool isQueueFull(const TaskQueue& q) {
 // Returns false (queue unchanged) if full; the caller prints the message.
 bool addTask(TaskQueue& q, const Task& t) {
     if (isQueueFull(q)) {
-        return false;
+        
+           return false;
     }
     q.items[q.rear] = t;
     q.rear = (q.rear + 1) % QUEUE_CAPACITY;   // wrap around
@@ -59,4 +59,3 @@ void showPending(const TaskQueue& q) {
             << " | Product " << t.product
             << " | Qty: " << t.quantity << "\n";
     }
-} 
