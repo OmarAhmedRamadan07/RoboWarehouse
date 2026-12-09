@@ -1,4 +1,4 @@
-# Contribution Log - RoboWarehouse (TeamXX)
+# Contribution Log - RoboWarehouse
 
 | Member | Files | Branch | What I did | Date |
 |--------|-------|--------|-----------|------|
